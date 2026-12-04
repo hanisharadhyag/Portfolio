@@ -3,6 +3,7 @@ import {
   Cpu,
   Database,
   Download,
+  ExternalLink,
   Github,
   Linkedin,
   Sparkles,
@@ -73,6 +74,16 @@ export default function Hero() {
               >
                 <Download className="h-4 w-4 text-[#7655F7] dark:text-[#A78BFA]" />
                 <span>Download Resume</span>
+              </a>
+
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-black/[0.1] bg-white/80 px-5 py-2.5 text-sm font-medium text-[#11101C] whitespace-nowrap shrink-0 backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-[#7655F7]/45 hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#7655F7] dark:border-white/[0.1] dark:bg-[#161522]/85 dark:text-white dark:hover:border-[#A78BFA]/45 dark:hover:bg-[#1B1A2A]"
+              >
+                <ExternalLink className="h-4 w-4 text-[#7655F7] dark:text-[#A78BFA]" />
+                <span>View Resume</span>
               </a>
             </div>
 
