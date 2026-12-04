@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanish Aradhya G — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Hanish Aradhya G, B.Tech CSE (AIML) student at REVA University, Bengaluru — Full-Stack & AI/ML Developer."
+    />
+    <meta property="og:title" content="Hanish Aradhya G — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Hanish Aradhya G, B.Tech CSE (AIML) student at REVA University, Bengaluru — Full-Stack & AI/ML Developer."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F7FC] text-[#11101C] dark:bg-[#09090F] dark:text-white antialiased selection:bg-[#7655F7] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
